@@ -1,0 +1,26 @@
+{
+  "name": "ระบบประเมินแพทย์ประจำบ้านวิสัญญี v2.0",
+  "short_name": "ประเมินวิสัญญี",
+  "description": "ระบบประเมินการปฏิบัติงานแพทย์ประจำบ้านวิสัญญีวิทยา เวอร์ชัน 2.0",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F1F6F5",
+  "theme_color": "#166558",
+  "lang": "th",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
